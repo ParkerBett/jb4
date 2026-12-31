@@ -1,23 +1,28 @@
 <html manifest="cache.appcache">
 <head>
-<title>mansoor0x · PS4 Exploit</title>
+<title>XP · PS4 Exploit</title>
 <style>
+:root { color-scheme: dark; --xp-cyan: #35c8f4; --xp-bg: #07111d; --xp-text: #e8f4fb; }
+* { box-sizing: border-box; }
 body {
-    background-color: #ffffff;
-    color: #111111;
-    font-size: 20px;
-    text-align: center;
-    margin: 0;
-    overflow: hidden;
+    min-height: 100vh; background:
+      radial-gradient(ellipse at 50% 35%, rgba(53,200,244,.16), transparent 48%),
+      var(--xp-bg);
+    color: var(--xp-text); font: 14px/1.6 'JetBrains Mono', Consolas, monospace;
+    text-align: center; margin: 0; overflow: hidden;
 }
 .info {
-    position: absolute;
-    top: 45%;
-    left: 50%;
-    font-size: 22px;
-    font-family: monospace;
-    color: #111111;
+    position: absolute; top: 45%; left: 50%; width: min(88%, 560px);
+    padding: 30px 24px; border: 1px solid rgba(53,200,244,.22);
+    border-radius: 18px; background: rgba(13,29,44,.86);
+    box-shadow: 0 20px 70px rgba(0,0,0,.3);
+    font-size: 16px; color: var(--xp-cyan); letter-spacing: .04em;
     transform: translate(-50%, -50%);
+}
+.info::before {
+    content: "XP"; display: block; margin-bottom: 16px;
+    color: #e8f4fb; font: 900 30px/1 Inter, Arial, sans-serif;
+    letter-spacing: .16em;
 }
 </style>
 <script>
@@ -27,12 +32,12 @@ history.go(-histlength);
 
 function DLProgress(e) {
     var pct = Math.round(e.loaded / e.total * 100);
-    msgs.innerHTML = "mansoor0x &middot; Installing ... " + pct + "%";
+    msgs.innerHTML = "XP &middot; Installing ... " + pct + "%";
 }
 
 function DisplayCacheProgress() {
     setTimeout(function () {
-        msgs.innerHTML = "mansoor0x &middot; Cache OK";
+        msgs.innerHTML = "XP &middot; Cache OK";
     }, 2000);
     setTimeout(function () {
         location.reload();
