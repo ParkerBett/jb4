@@ -3,16 +3,16 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-    <title>MANSOOR0X // NVS</title>
+    <title>XP · PS4 Exploit</title>
     <style>
       @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&family=JetBrains+Mono:wght@400;700&display=swap');
 
       :root {
-        --color-bg: #05070a;
-        --color-initial: #52688f;
-        --color-ok: #00ff88;
-        --color-fail: #ff3333;
-        --color-text: #e0e6ed;
+        --color-bg: #07111d;
+        --color-initial: #35c8f4;
+        --color-ok: #69e6b0;
+        --color-fail: #ff7185;
+        --color-text: #e8f4fb;
         --glass: blur(20px) saturate(180%);
         --ease: cubic-bezier(0.23, 1, 0.32, 1);
       }
@@ -41,8 +41,8 @@
         position: absolute;
         inset: 0;
         background-image: 
-          radial-gradient(at 10% 20%, rgba(30, 58, 138, 0.15) 0px, transparent 50%),
-          radial-gradient(at 90% 80%, rgba(8, 145, 178, 0.15) 0px, transparent 50%);
+          radial-gradient(at 10% 20%, rgba(53, 200, 244, 0.17) 0px, transparent 50%),
+          radial-gradient(at 90% 80%, rgba(32, 123, 180, 0.13) 0px, transparent 50%);
         opacity: 0.8;
         z-index: -1;
       }
@@ -52,10 +52,10 @@
         width: 90%;
         max-width: 400px;
         aspect-ratio: 1/1;
-        background: rgba(255, 255, 255, 0.03);
+        background: rgba(13, 29, 44, 0.82);
         backdrop-filter: var(--glass);
         -webkit-backdrop-filter: var(--glass);
-        border: 1px solid rgba(255, 255, 255, 0.06);
+        border: 1px solid rgba(53, 200, 244, 0.18);
         border-radius: 40px;
         display: flex;
         flex-direction: column;
@@ -63,7 +63,7 @@
         align-items: center;
         transition: all 0.6s var(--ease);
         box-shadow: 0 30px 60px rgba(0,0,0,0.4), 
-                    inset 0 0 0 1px rgba(255,255,255,0.05);
+                    inset 0 0 0 1px rgba(53,200,244,0.08);
       }
 
       body.done #main-container {
@@ -78,13 +78,13 @@
         border-color: rgba(255, 51, 51, 0.3);
       }
 
-      #brand {
+       #brand {
         font-weight: 900;
-        font-size: 24px;
-        letter-spacing: 0.05em;
+        font-size: 27px;
+        letter-spacing: 0.16em;
         text-transform: uppercase;
-        margin-bottom: 40px;
-        background: linear-gradient(to bottom right, #ffffff, #8b9bb4);
+        margin-bottom: 34px;
+        background: linear-gradient(120deg, #f2fbff, #35c8f4);
         -webkit-background-clip: text;
         -webkit-text-fill-color: transparent;
         transition: all 0.5s var(--ease);
@@ -196,7 +196,7 @@
         white-space: pre-wrap;
         font: 12px/1.6 'JetBrains Mono', monospace;
         background: rgba(255, 255, 255, 0.03);
-        border: 1px solid rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(53, 200, 244, 0.14);
         border-radius: 12px;
         padding: 16px;
         max-height: calc(100vh - 100px);
@@ -209,7 +209,7 @@
       .warn { color: #e3b341; }
       .safe { color: var(--color-ok); }
       .danger { color: var(--color-fail); }
-      code { color: #8b9bb4; font-family: 'JetBrains Mono', monospace; }
+      code { color: #79dff8; font-family: 'JetBrains Mono', monospace; }
 
       @keyframes real-spin {
         to { transform: rotate(360deg); }
@@ -234,7 +234,7 @@
   <body>
 
     <div id="main-container">
-        <div id="brand">MANSOOR0X</div>
+        <div id="brand">XP</div>
         <div id="visual-indicator">
             <div id="spin"></div>
             <div class="pulse"></div>
@@ -249,7 +249,7 @@
       <div id="out"></div>
     </div>
 
-    <div id="footer">MANSOOR0X // NVS_CORE</div>
+    <div id="footer">XP // PS4 EXPLOIT</div>
 
     <script type="module">
       import "./jb.js?v=10";
